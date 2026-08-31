@@ -1,0 +1,15 @@
+# build outputs
+build/
+backend/target/
+
+# mops package cache and the localhost chain's state
+.mops/
+.thebes/
+
+# local identity material never belongs in a repo
+*.seed
+*.secret.json
+
+# local key material and root node_modules
+*.key
+node_modules/
