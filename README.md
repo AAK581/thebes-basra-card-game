@@ -1,6 +1,6 @@
 # thebes-basra-card-game
 
-**Basra (البصرة)** — the traditional Egyptian fishing card game, you vs
+**Basra (البصرة)**... The traditional Egyptian card game, you vs
 an AI opponent, running fully on the **Thebes** substrate. The game
 itself lives in the frontend; the backend canister keeps a persistent
 on-chain leaderboard (best score per player name).
@@ -25,7 +25,7 @@ pre-allocated when this project was created, so the frontend already
 knows how to reach its backend.
 
 If the build complains about `moc` options, your PATH's `moc` is Qt's
-meta-object compiler, not Motoko's — put the real one first, e.g.
+meta-object compiler, not Motoko's. Put the real one first, e.g.
 `PATH=/opt/moc-thebes:$PATH thebes-deploy deploy`.
 
 ## Talk to the backend from the CLI
@@ -52,7 +52,7 @@ boundary at:
 The exact URL (with your cid filled in) is printed at the end of every
 `thebes-deploy deploy` run.
 
-## Identity (Memphis) — only if you scaffolded with it
+## Identity (Memphis), only if you scaffolded with it
 
 If this project has `frontend/public/passkey.js` (React) or
 `frontend/dist/passkey.js` (no-framework), Memphis passkey sign-in is
