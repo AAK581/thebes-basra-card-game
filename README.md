@@ -59,7 +59,10 @@ If this project has `frontend/public/passkey.js` (React) or
 wired up. Memphis is Thebes' identity layer — the substrate's Internet
 Identity equivalent — living at canister **921**.
 
-- A new name **registers** a passkey; an existing name **signs in**.
+- An existing name **signs in** with its passkey. A new name is created
+  with two keys, as Memphis requires: a 12-word recovery phrase (shown
+  first, to write down) and this device's passkey, registered together.
+- A device without the passkey can sign in with the name and the phrase.
 - The session (anchor id + token + display tag) persists in
   localStorage, so a refresh stays signed in.
 - React: the `useMemphis()` hook and `<MemphisGate>` component.
